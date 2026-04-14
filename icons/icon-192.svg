@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="14" x2="172" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F1A33"/>
+      <stop offset="0.55" stop-color="#12284D"/>
+      <stop offset="1" stop-color="#0B1020"/>
+    </linearGradient>
+    <linearGradient id="card" x1="42" y1="40" x2="150" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#89B8FF"/>
+      <stop offset="0.55" stop-color="#5D88E8"/>
+      <stop offset="1" stop-color="#2E4A82"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="48" fill="url(#bg)"/>
+  <path d="M-6 146C28 116 52 108 76 111c20 2 37 13 56 12 15-1 29-8 40-17v86H-6z" fill="#1E3A70" fill-opacity=".45"/>
+  <path d="M61 41h70c12.15 0 22 9.85 22 22v66c0 12.15-9.85 22-22 22H61c-12.15 0-22-9.85-22-22V63c0-12.15 9.85-22 22-22z" fill="url(#card)"/>
+  <path d="M64 51h64c7.73 0 14 6.27 14 14v10c-9-5-18-6-28-6H64z" fill="#fff" fill-opacity=".18"/>
+  <path d="M73 61l23 27 23-27v63l-23-13-23 13z" fill="#0B1020"/>
+  <path d="M82 72l14 16 14-16v37l-14-8-14 8z" fill="#F7FBFF"/>
+  <path d="M132 55l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#FFC76B"/>
+</svg>

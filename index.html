@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Memora">
+  <title>Memora</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/icon-512.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero-card">
+      <span class="hero-badge">MEMORA VAULT</span>
+      <h1>Save the links you actually want to revisit.</h1>
+      <p>Collect videos, Instagram posts, articles, gadgets, DIY ideas, and smart references in one premium library.</p>
+    </header>
+
+    <section class="toolbar">
+      <label class="search-field">
+        <span class="sr-only">Search content</span>
+        <input id="searchInput" type="search" placeholder="Search by title, link, or notes">
+      </label>
+      <div id="filterTags" class="chip-group"></div>
+    </section>
+
+    <section class="panel add-panel">
+      <div class="section-heading">
+        <h2>Add Content</h2>
+        <p>Store a link with multi-tagging, smart notes, and a clean watch queue.</p>
+      </div>
+
+      <form id="contentForm" class="content-form">
+        <label class="field">
+          <span>Title</span>
+          <input id="titleInput" type="text" placeholder="Title">
+        </label>
+
+        <label class="field">
+          <span>Link</span>
+          <input id="linkInput" type="text" placeholder="Link">
+        </label>
+
+        <label class="field">
+          <span>Extra Context (Optional)</span>
+          <textarea id="notesInput" rows="4" placeholder="Extra context"></textarea>
+        </label>
+
+        <div class="field">
+          <span>Suggested Tags</span>
+          <div id="suggestedTags" class="chip-group"></div>
+          <p class="helper-text">Tags are chosen automatically from the title, link, and notes.</p>
+        </div>
+
+        <div class="field">
+          <span>Smart Notes Preview</span>
+          <div id="smartNotesPreview" class="detail-card"></div>
+        </div>
+
+        <div class="field">
+          <span>Status</span>
+          <div id="statusGroup" class="chip-group"></div>
+        </div>
+
+        <button id="saveButton" class="primary-button" type="submit">Save Content</button>
+      </form>
+    </section>
+
+    <section class="library-section">
+      <div class="section-heading">
+        <h2>Saved Content</h2>
+        <p id="librarySubtitle">0 items ready to revisit</p>
+      </div>
+      <div id="contentList" class="content-list"></div>
+      <div id="emptyState" class="panel empty-state hidden">
+        <h3>No matching content</h3>
+        <p>Try another search or add a fresh link above.</p>
+      </div>
+    </section>
+  </div>
+
+  <dialog id="detailModal" class="detail-modal">
+    <div class="detail-modal__content">
+      <button id="closeDetailButton" class="text-button" type="button">Back to library</button>
+      <div class="panel detail-panel">
+        <div id="detailStatus"></div>
+        <h2 id="detailTitle"></h2>
+
+        <div class="detail-block">
+          <span>Link</span>
+          <p id="detailLinkText" class="detail-link-text"></p>
+          <button id="openLinkButton" class="secondary-button" type="button">Open Link</button>
+        </div>
+
+        <div class="detail-block">
+          <span>Notes</span>
+          <p id="detailNotes"></p>
+        </div>
+
+        <div class="detail-block">
+          <span>Tags</span>
+          <div id="detailTags" class="chip-group"></div>
+        </div>
+
+        <button id="toggleStatusButton" class="primary-button" type="button"></button>
+        <button id="deleteButton" class="danger-button" type="button">Delete Content</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./app.js"></script>
+</body>
+</html>
